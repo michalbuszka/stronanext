@@ -138,14 +138,20 @@ function Contact () {
                                 <img className='contact-Icon' src={footerIconMail} alt='mail'/>
                                 sales@nextlighting.eu
                                 </a>
-                                <a className={'contact-Link'} href='tel:+48789036056'>
-                                    <img className='contact-Icon' src={footerIconPhone} alt='+48 780 147 737'/>
-                                    +48 798 123 022
+                                <a className={'contact-Link'} href='tel:+48 519309339'>
+                                    <img className='contact-Icon' src={footerIconPhone} alt='+48519309 339'/>
+                                    Zamówienia: +48 519 309 339
+                                </a>
+                                <p>Sprawy organizacyjne / firmowe – Remigiusz Buszka, </p>
+                                <a className={'contact-Link'} href='tel:+48511988968'>
+                                    <img className='contact-Icon' src={footerIconPhone} alt='+48511988968'/>
+                                     Prokurent: +48 511 988 968
                                 </a>
                                 <a className={'contact-Link'} href='https://www.linkedin.com/company/73946341/admin/notifications/all/' rel='noreferrer' target="_blank">
                                     <img className='contact-Icon' src={footerIconLinkedin} alt='LinkedIn'/>
                                     LinkedIn
                                 </a>
+                                {/*
                                 <a className={'contact-Link'} href='https://www.facebook.com/Next-Lighting-Ltd-103384115441575' rel='noreferrer' target="_blank">
                                     <img className='contact-Icon' src={footerIconFacebook} alt='Facebook'/>
                                     Facebook
@@ -154,6 +160,7 @@ function Contact () {
                                     <img className='contact-Icon' src={footerIconYoutube} alt='Youtube'/>
                                     Youtube
                                 </a>
+                                */}
                             </div>
                             <div className='contactGroupBox'>
                                 <p>Dystrybutor lamp T8 450 mm na Polskę</p>

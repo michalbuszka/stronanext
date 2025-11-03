@@ -138,14 +138,21 @@ function Contact () {
                                 <img className='contact-Icon' src={footerIconMail} alt='mail'/>
                                 sales@nextlighting.eu
                                 </a>
-                                <a className={'contact-Link'} href='tel:+48789036056'>
-                                    <img className='contact-Icon' src={footerIconPhone} alt='+48 780 147 737'/>
-                                    +48 798 123 022
+                                <a className={'contact-Link'} href='tel:++48519309339'>
+                                    <img className='contact-Icon' src={footerIconPhone} alt='+48519309339'/>
+                                    Orders: +48 519 309 339
+                                </a>
+                                <p>Formal and legal matters – Remigiusz Buszka, </p>
+                                <a className={'contact-Link'} href='tel:+48511988968'>
+                                    <img className='contact-Icon' src={footerIconPhone} alt='+48511988968'/>
+                                     Company Proxy: +48 511 988 968
                                 </a>
                                 <a className={'contact-Link'} href='https://www.linkedin.com/company/73946341/admin/notifications/all/' rel='noreferrer' target="_blank">
                                     <img className='contact-Icon' src={footerIconLinkedin} alt='LinkedIn'/>
                                     LinkedIn
                                 </a>
+                                {/*
+                                /*
                                 <a className={'contact-Link'} href='https://www.facebook.com/Next-Lighting-Ltd-103384115441575' rel='noreferrer' target="_blank">
                                     <img className='contact-Icon' src={footerIconFacebook} alt='Facebook'/>
                                     Facebook
@@ -154,6 +161,8 @@ function Contact () {
                                     <img className='contact-Icon' src={footerIconYoutube} alt='Youtube'/>
                                     Youtube
                                 </a>
+                                */
+                                }
                             </div>
                             <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2398.7404169725573!2d18.69050127634151!3d53.043002472202815!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x471ccd03e29dfc59%3A0xcddeeef63edbac0c!2sNEXT%20Lighting%20sp.%20z%20o.o.!5e0!3m2!1spl!2spl!4v1696442876299!5m2!1spl!2spl" style={{width: "100%", height: "300px", borderWidth: "0"}} llowfullscreen="" loading="lazy"></iframe>
                         </div>

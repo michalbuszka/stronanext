@@ -67,6 +67,7 @@
 {
   display: flex;
   flex-direction: row;
+  margin: 8px;
   gap: 5px;
   text-decoration: none;
   color: #081424;;
