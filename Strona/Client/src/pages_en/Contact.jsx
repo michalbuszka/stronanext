@@ -129,7 +129,7 @@ function Contact () {
                             <Line color1='#dfc08d' color2='#69dbe1' color3='white' lineWidth='200px' lineHeight='2px' />
                             <div className='contactGroupBox'>
                                 <p>NEXT Lighting Ltd</p>
-                                <p>Chrzanowskiego 23 str.</p>
+                                <p>Szosa Bydgoska 56</p>
                                 <p>87-100 Toruń</p>
                                 <p>Poland</p>
                             </div>

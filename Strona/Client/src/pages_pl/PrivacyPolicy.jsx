@@ -41,7 +41,7 @@ function PrivacyPolicy () {
                             </li>
                             <li className='privacyPolicy-list'> 
                                 <span className='priacyPolicy-bold'>Who is the administrator of personal data?</span>
-                                The data administrator is NEXT Lighting Ltd, Chrzanowskiego 23 str., 87-100 Toruń, Poland, VAT ID: PL8792733632, telephone: +48 789 036 056, e-mail: sales@nextlighting.eu.
+                                The data administrator is NEXT Lighting Ltd, Szosa Bydgoska 56, 87-100 Toruń, Poland, VAT ID: PL8792733632, telephone: +48 519 309 339, e-mail: sales@nextlighting.eu.
                             </li>
                         </ol>
                     </div>
